@@ -1,0 +1,106 @@
+/* Clean, professional, clinical design system tokens */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Medical/Radiology Color Palette */
+  --hospital-bg: #f8fafc;
+  --hospital-sidebar: #ffffff;
+  --hospital-card: #ffffff;
+  
+  --hospital-primary: #1e3a8a; /* Deep trust blue */
+  --hospital-primary-medium: #3b82f6; /* Accent clinical blue */
+  --hospital-primary-light: #eff6ff; /* Soft blue tint */
+  
+  --hospital-accent: #0f766e; /* Teal */
+  --hospital-accent-medium: #14b8a6; /* Bright teal */
+  --hospital-accent-light: #f0fdfa; /* Soft teal tint */
+  
+  --hospital-cyan: #0891b2; /* Muted Cyan */
+  --hospital-cyan-light: #ecfeff;
+  
+  --hospital-text-main: #0f172a; /* Near black Slate 900 */
+  --hospital-text-secondary: #334155; /* Slate 700 */
+  --hospital-text-muted: #64748b; /* Slate 500 */
+  --hospital-text-light: #94a3b8; /* Slate 400 */
+  
+  --hospital-border: #e2e8f0; /* Slate 200 */
+  --hospital-border-hover: #cbd5e1; /* Slate 300 */
+  
+  /* Clinical Status Colors */
+  --hospital-success: #0d9488; /* Teal success */
+  --hospital-success-bg: #f0fdfa;
+  --hospital-warning: #d97706; /* Muted orange warning */
+  --hospital-warning-bg: #fffbeb;
+  --hospital-danger: #e11d48; /* Crimson clinical alert, not neon red */
+  --hospital-danger-bg: #fff1f2;
+  
+  /* Shadows and Spacing */
+  --hospital-shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05);
+  --hospital-shadow: 0 4px 6px -1px rgba(15, 23, 42, 0.08), 0 2px 4px -2px rgba(15, 23, 42, 0.04);
+  --hospital-shadow-lg: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+  
+  --hospital-radius-sm: 6px;
+  --hospital-radius: 10px;
+  --hospital-radius-lg: 16px;
+  
+  --font-primary: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-heading: 'Outfit', 'Inter', system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--hospital-bg);
+  color: var(--hospital-text-main);
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: var(--hospital-text-main);
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: var(--font-primary);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Custom Scrollbar for Clinical Panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--hospital-border);
+  border-radius: var(--hospital-radius-sm);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--hospital-text-light);
+}
+
+/* Layout Utilities */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+}
